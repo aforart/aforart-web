@@ -1,0 +1,128 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: #FAF9F6;
+  --surface-dim: #F3F1EC;
+  --surface-bright: #FAF9F6;
+  --surface-container-lowest: #FFFFFF;
+  --surface-container-low: #F4F3F1;
+  --surface-container: #EFEEEB;
+  --surface-container-high: #E8E5DE;
+  --surface-container-highest: #E3E2E0;
+  --on-surface: #292824;
+  --on-surface-variant: #484740;
+  --outline: #E8E5DE;
+  --outline-variant: #DDD9D0;
+  --primary: #141410;
+  --secondary: #8D4D34;
+  --vermillion: #EF4444;
+}
+
+html {
+  background: var(--surface);
+  color: #292824;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-color: #FAF9F6;
+  color: #292824;
+  font-family: "Space Grotesk", "Inter", system-ui, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Material Symbols Outlined */
+.material-symbols-outlined {
+  font-family: 'Material Symbols Outlined';
+  font-weight: normal;
+  font-style: normal;
+  font-size: 20px;
+  line-height: 1;
+  display: inline-block;
+  white-space: nowrap;
+  word-wrap: normal;
+  direction: ltr;
+  -webkit-font-feature-settings: 'liga';
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #292824;
+  color: #FAF9F6;
+}
+
+/* Architectural Gallery Shadow */
+.gallery-artwork-shadow {
+  box-shadow: 0 24px 48px -12px rgba(41, 40, 36, 0.16), 0 8px 20px -4px rgba(41, 40, 36, 0.08);
+}
+
+/* Button Archetypes */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: #141410;
+  color: #FAF9F6;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid #141410;
+  border-radius: 0px;
+  transition: all 0.2s ease;
+}
+
+.btn-primary:hover {
+  background-color: #EF4444;
+  border-color: #EF4444;
+  color: #FAF9F6;
+}
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 24px;
+  background-color: transparent;
+  color: #292824;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: 1px solid #E8E5DE;
+  border-radius: 0px;
+  transition: all 0.2s ease;
+}
+
+.btn-ghost:hover {
+  background-color: #F4F3F1;
+  border-color: #292824;
+}
+
+/* Eyebrows & Monospace Archival Tags */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #484740;
+  font-family: "JetBrains Mono", monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Cartesian Crosshair registration ticks */
+.cartesian-crosshair {
+  position: relative;
+}
+.cartesian-crosshair::before,
+.cartesian-crosshair::after {
+  content: "";
+  position: absolute;
+  background-color: #DDD9D0;
+}
