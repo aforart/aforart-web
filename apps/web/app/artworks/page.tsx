@@ -218,7 +218,7 @@ export default function ArtworksPage() {
                       href={`/artworks/${item.slug || item.id}`}
                       className="inline-flex items-center space-x-1.5 font-mono text-xs text-secondary hover:text-on-surface transition-colors"
                     >
-                      <span>Acquisition Dossier</span>
+                      <span>Acquisition</span>
                       <ArrowRight size={12} />
                     </Link>
                     <Link

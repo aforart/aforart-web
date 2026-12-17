@@ -144,9 +144,9 @@ export default function ArtistProfilePage() {
         <div className="md:col-span-4 aspect-[4/5] overflow-hidden bg-surface-container border border-outline/50 shadow-sm">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src={artist.portrait_url || "/assets/entropy_portrait_1762595028.png"}
+            src={artist.portrait_url || "/assets/profile_pics/prabakaran.jpeg"}
             alt={artist.name}
-            className="w-full h-full object-cover grayscale contrast-110"
+            className="w-full h-full object-cover grayscale contrast-110 hover:grayscale-0 transition-all duration-500"
           />
         </div>
 
@@ -247,38 +247,24 @@ export default function ArtistProfilePage() {
         <section className="pt-6 space-y-12">
           <div className="pb-4 border-b border-outline">
             <span className="font-mono text-xs uppercase tracking-widest text-secondary block mb-1 font-medium">
-              CURATORIAL DOSSIER // RESEARCH AGENDA
+              CURATORIAL // RESEARCH AGENDA
             </span>
             <h2 className="font-headline text-3xl sm:text-4xl text-on-surface font-normal">
               Curation, Systems &amp; Interdisciplinary Philosophy
             </h2>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="p-8 bg-white border border-outline shadow-sm flex flex-col justify-between">
               <div>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-secondary block mb-2 font-medium">
-                  01 // ART, SCIENCE &amp; TECH
-                </span>
-                <h3 className="font-headline text-xl text-on-surface font-medium mb-3">
-                  Cognitive Synthesis
-                </h3>
-                <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                  Investigating how concepts acquire material form. Exploring the friction between human perception and computational models, defending what resists compression.
-                </p>
-              </div>
-            </div>
-
-            <div className="p-8 bg-white border border-outline shadow-sm flex flex-col justify-between">
-              <div>
-                <span className="font-mono text-[11px] uppercase tracking-wider text-secondary block mb-2 font-medium">
-                  02 // RL &amp; ASYMPTOTIC SYSTEMS
+                  01 // AI
                 </span>
                 <h3 className="font-headline text-xl text-on-surface font-medium mb-3">
                   Voice vs. Optimization
                 </h3>
                 <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                  Examining reinforcement learning bounds where mathematical optimization flattens nuance. Positioning fine art as an irreplaceable counterweight to synthetic homogenization.
+                  Examining reinforcement learning systems, asymptotic behavior, and the boundaries where mathematical optimization flattens nuance — defending what resists compression.
                 </p>
               </div>
             </div>
@@ -286,13 +272,13 @@ export default function ArtistProfilePage() {
             <div className="p-8 bg-white border border-outline shadow-sm flex flex-col justify-between">
               <div>
                 <span className="font-mono text-[11px] uppercase tracking-wider text-secondary block mb-2 font-medium">
-                  03 // SPATIAL ARCHITECTURE
+                  02 // ART
                 </span>
                 <h3 className="font-headline text-xl text-on-surface font-medium mb-3">
-                  Institutional Curation
+                  Curatorial Practice &amp; Spatial Form
                 </h3>
                 <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                  Directing the physical-digital sanctuary of A FOR ART. Curating spatial interventions, generational dialogues, and permanent institutional archives.
+                  Directing the art sanctuary of A FOR ART — curating spatial interventions, generational dialogues, and human expression as an irreplaceable counterweight to synthetic speed.
                 </p>
               </div>
             </div>

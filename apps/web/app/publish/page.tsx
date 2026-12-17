@@ -7,16 +7,11 @@ export default function PublishPage() {
   const publications = [
     {
       title: "A FOR ART — Official Exhibition Press Kit",
-      category: "Press & Curatorial Dossier",
+      category: "Press & Curatorial Kit",
       format: "PDF Document · 24 Pages",
       desc: "Complete curatorial statements, artist biographies for Prabakaran Swaminathan, Sutharth S. Prabakaran, and Surweesh S. Prabakaran, Gallery Veda venue notes, and high-res image plates.",
     },
-    {
-      title: "Genesis to G30: Thirty Years of Brotherhood in Art",
-      category: "Historical Monograph",
-      format: "Archival Volume · 320 Pages",
-      desc: "Documenting the journey of the 1993-1998 batch from the Government College of Fine Arts Chennai from their 1997 Genesis debut to current spatial works.",
-    },
+    
     {
       title: "It Speaks When Forgets Itself — Curatorial Essay",
       category: "Theoretical Paper",

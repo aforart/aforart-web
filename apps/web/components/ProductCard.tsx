@@ -87,7 +87,7 @@ export default function ProductCard({ artwork }: ProductCardProps) {
             href={`/artworks/${artwork.slug || artwork.id}`}
             className="px-3.5 h-9 inline-flex items-center gap-1.5 bg-primary hover:bg-secondary text-surface text-xs font-mono tracking-wider transition-all"
           >
-            <span>View Dossier</span>
+            <span>View Work</span>
             <ArrowRight size={12} />
           </Link>
         </div>

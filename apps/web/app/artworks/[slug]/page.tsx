@@ -78,7 +78,7 @@ export default function ArtworkDetailPage() {
   if (loading) {
     return (
       <main className="min-h-screen pt-36 pb-20 px-6 flex items-center justify-center font-mono text-xs text-on-surface-variant bg-surface">
-        Retrieving curatorial dossier...
+        Retrieving artwork details...
       </main>
     );
   }

@@ -15,7 +15,7 @@ export default function ArtistCard({ artist }: ArtistCardProps) {
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          src={artist.portrait_url || "/assets/entropy_portrait_1762595028.png"}
+          src={artist.portrait_url || "/assets/profile_pics/prabakaran.jpeg"}
           alt={artist.name}
           className="w-full h-full object-cover grayscale contrast-110 transition-all duration-700 group-hover:scale-105 group-hover:grayscale-0"
         />
