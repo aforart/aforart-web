@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { Instagram, Mail } from "lucide-react";
 
 export default function Footer() {
   const pathname = usePathname();
@@ -36,6 +37,24 @@ export default function Footer() {
               <Link href="/artworks" className="hover:text-on-surface transition-colors">
                 Dimension Index
               </Link>
+              <span className="text-outline">/</span>
+              <a
+                href="https://www.instagram.com/aforart.official?avpt=dzQycThlYWM2bHJx"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 hover:text-on-surface transition-colors"
+              >
+                <Instagram size={12} />
+                <span>Instagram</span>
+              </a>
+              <span className="text-outline">/</span>
+              <a
+                href="mailto:aforart.official@gmail.com"
+                className="inline-flex items-center gap-1 hover:text-on-surface transition-colors"
+              >
+                <Mail size={12} />
+                <span>aforart.official@gmail.com</span>
+              </a>
             </div>
           </div>
         </div>
@@ -86,6 +105,22 @@ export default function Footer() {
           <Link href="/about" className="text-on-surface-variant hover:text-on-surface transition-colors">
             Colophon
           </Link>
+          <a
+            href="https://www.instagram.com/aforart.official?avpt=dzQycThlYWM2bHJx"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface transition-colors"
+          >
+            <Instagram size={13} />
+            <span>Instagram</span>
+          </a>
+          <a
+            href="mailto:aforart.official@gmail.com"
+            className="inline-flex items-center gap-1.5 text-on-surface-variant hover:text-on-surface transition-colors"
+          >
+            <Mail size={13} />
+            <span>aforart.official@gmail.com</span>
+          </a>
         </div>
 
         {/* Bottom Line: Exact Immutable Copyright & Location coordinates */}
