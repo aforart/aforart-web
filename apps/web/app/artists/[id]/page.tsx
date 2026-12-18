@@ -35,11 +35,11 @@ export default function ArtistProfilePage() {
 
   const getInitialArtworks = (id?: string) => {
     if (!id) return [];
-    if (id.includes("prabakaran") && !id.includes("sutharth") && !id.includes("surweesh") && !id.includes("suweesh")) {
-      return PRABAKARAN_ARTWORKS;
-    }
     if (id.includes("sutharth")) {
       return SUTHARTH_ARTWORKS;
+    }
+    if (id.includes("prabakaran") && !id.includes("surweesh") && !id.includes("suweesh")) {
+      return PRABAKARAN_ARTWORKS;
     }
     return [];
   };
@@ -198,8 +198,8 @@ export default function ArtistProfilePage() {
         </div>
       </section>
 
-      {/* Exhibitions & Curatorial History */}
-      {artist.exhibitions && artist.exhibitions.length > 0 && (
+      {/* Exhibitions & Curatorial History (for Sutharth & Surweesh) */}
+      {artist.id !== "prabakaran-swaminathan" && artist.exhibitions && artist.exhibitions.length > 0 && (
         <section className="mb-20 p-8 border border-outline bg-white shadow-sm">
           <span className="font-mono text-xs uppercase tracking-widest text-on-surface-variant block mb-4">
             CHRONOLOGY // EXHIBITIONS &amp; MILESTONES
@@ -216,7 +216,110 @@ export default function ArtistProfilePage() {
         </section>
       )}
 
-      {/* Works Grid (for Artists) OR Curatorial Framework (for Curator Surweesh) */}
+      {/* Prabhakaran Swaminathan: Solo Exhibitions, Awards & Honors, International Exhibitions, Camps & Workshops */}
+      {artist.id === "prabakaran-swaminathan" && (
+        <section className="pt-2 space-y-12 mb-20">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            {/* Solo Exhibitions */}
+            <div className="p-8 bg-white border border-outline shadow-sm">
+              <span className="font-mono text-xs uppercase tracking-widest text-secondary block mb-4 font-medium">
+                01 // SOLO EXHIBITIONS
+              </span>
+              <div className="divide-y divide-outline">
+                {[
+                  { year: "2008", title: "Acquisition of Knowledge", venue: "Forum Art Gallery, Chennai" },
+                  { year: "2007", title: "Silence", venue: "Ayya Art Gallery, Chennai" },
+                  { year: "2006", title: "Search for Surface", venue: "Chennai" },
+                ].map((item, i) => (
+                  <div key={i} className="py-4 first:pt-0 last:pb-0 flex items-baseline gap-6">
+                    <span className="font-headline text-lg text-secondary shrink-0 w-16">{item.year}</span>
+                    <div>
+                      <p className="font-body text-sm font-medium text-on-surface">{item.title}</p>
+                      <p className="font-mono text-xs text-on-surface-variant mt-0.5">{item.venue}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* Awards & Honors */}
+            <div className="p-8 bg-white border border-outline shadow-sm">
+              <span className="font-mono text-xs uppercase tracking-widest text-secondary block mb-4 font-medium">
+                02 // AWARDS &amp; HONORS
+              </span>
+              <div className="divide-y divide-outline">
+                {[
+                  { year: "2020", title: "World Tamil Research Centre Award", venue: "Chennai" },
+                  { year: "2014–16", title: "Junior Fellowship", venue: "Ministry of Culture, Government of India" },
+                  { year: "2009", title: "Arnawaz Vasudev Charities Scholarship", venue: "Chennai" },
+                  { year: "2006–07", title: "Lalit Kala Akademi Research Scholar", venue: "Lalit Kala Akademi" },
+                  { year: "1998", title: "Tamil Nadu State Lalit Kala Akademi Award", venue: "Chennai" },
+                ].map((item, i) => (
+                  <div key={i} className="py-4 first:pt-0 last:pb-0 flex items-baseline gap-6">
+                    <span className="font-headline text-lg text-secondary shrink-0 w-20">{item.year}</span>
+                    <div>
+                      <p className="font-body text-sm font-medium text-on-surface">{item.title}</p>
+                      <p className="font-mono text-xs text-on-surface-variant mt-0.5">{item.venue}</p>
+                    </div>
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+          {/* International Exhibitions */}
+          <div className="p-8 bg-white border border-outline shadow-sm">
+            <span className="font-mono text-xs uppercase tracking-widest text-secondary block mb-6 font-medium">
+              03 // INTERNATIONAL EXHIBITIONS
+            </span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+              {[
+                { title: "Bharat Bhavan International Biennial", location: "India" },
+                { title: "ADOGI Mini Print International Exhibition", location: "Barcelona, Spain" },
+                { title: "L’Etang d’Art", location: "France" },
+                { title: "Wingfield Arts & Music Festival", location: "England" },
+              ].map((item, i) => (
+                <div key={i} className="p-5 bg-surface border border-outline">
+                  <strong className="font-body text-sm text-on-surface block leading-snug">{item.title}</strong>
+                  <span className="font-mono text-xs text-on-surface-variant block mt-2">{item.location}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          {/* Camp & Workshops */}
+          <div className="p-8 bg-white border border-outline shadow-sm">
+            <span className="font-mono text-xs uppercase tracking-widest text-secondary block mb-6 font-medium">
+              04 // CAMPS &amp; WORKSHOPS
+            </span>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-x-10 divide-y md:divide-y-0 divide-outline">
+              {[
+                { year: "2025", title: "“Varnabandham” National Art Fest – KG College", location: "Coimbatore" },
+                { year: "2022", title: "International Cultural Jamboree – National Painters Camp", location: "Mangalore" },
+                { year: "2019", title: "National Painting Camp – Lalit Kala Akademi, New Delhi", location: "Bangalore" },
+                { year: "2013", title: "Regional Painters Camp", location: "Goa" },
+                { year: "2013", title: "“Born to Win”", location: "Chennai" },
+                { year: "2012", title: "“Alva’s Varna Virasat” – Alva Education Foundation", location: "D.K. Karnataka" },
+                { year: "2007", title: "Regional Camp – South Zone Cultural Center at “DCS MAT”", location: "Kerala" },
+                { year: "2006", title: "Inter State Camp – Kerala Lalith Kala Akademi", location: "Karaikudi, Tamil Nadu" },
+                { year: "2006", title: "Safe Etching – Non-toxic Method Printmaking, Lalit Kala Akademi", location: "Chennai" },
+                { year: "2003", title: "Chennai Traffic Police – Hotel Residency", location: "Chennai" },
+                { year: "1998", title: "Nehru Yuva Kendra Sangathan", location: "Chennai" },
+                { year: "1997", title: "Tamil Nadu State Lalit Kala Akademi", location: "Chennai" },
+              ].map((item, i) => (
+                <div key={i} className="py-4 border-b border-outline flex items-baseline gap-5">
+                  <span className="font-headline text-lg text-secondary shrink-0 w-14">{item.year}</span>
+                  <div>
+                    <p className="font-body text-sm text-on-surface">{item.title}</p>
+                    <p className="font-mono text-xs text-on-surface-variant mt-0.5">{item.location}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {artworks.length > 0 ? (
         <section className="pt-6">
           <div className="flex flex-col sm:flex-row sm:items-baseline justify-between gap-4 mb-10 pb-4 border-b border-outline">
@@ -225,7 +328,7 @@ export default function ArtistProfilePage() {
                 DOCUMENTED OEUVRE
               </span>
               <h2 className="font-headline text-3xl sm:text-4xl text-on-surface font-normal">
-                Works by {artist.name} ({artworks.length})
+                Works by {artist.name}
               </h2>
             </div>
             <Link
@@ -294,7 +397,7 @@ export default function ArtistProfilePage() {
                 Collaborate on Research &amp; Curation
               </h3>
               <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                For exhibition curation, theoretical discourse, institutional writing, or academic inquiries, contact Surweesh S. Prabakaran directly.
+                For exhibition curation, theoretical discourse, institutional writing, or academic inquiries, contact Surweesh S Prabakaran directly.
               </p>
             </div>
             <a

@@ -1,41 +1,38 @@
 import Link from "next/link";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Mail } from "lucide-react";
+import { SURWEESH_ARTIST_PROFILE } from "../../lib/curatedWorks";
 
 export default function AboutPage() {
-  const leadership = [
+  const philosophyPillars = [
     {
-      role: "Founder & Artist",
-      name: "Prabhakaran Swaminathan",
-      credentials: "Chennai College of Painting (1993) · Tamil State Fine Arts Academy Award (1998)",
-      portrait: "/assets/profile_pics/prabakaran.jpeg",
-      bio: "Prabhakaran Swaminathan is a contemporary multidisciplinary artist, writer and a poet from Chennai. He joined the Chennai College of Painting in 1993 and received the Tamil State Fine Arts Academy Award in 1998. A key member of the Genesis artist collective, he explores contemporary expression through painting, mixed media, and exhibition curation.",
-      quote: "Art is a way of life, not a method. A method follows rules; life does not. Art exists beyond fixed structures — it is freedom.",
+      num: "01 // ONTOLOGY",
+      title: "From Memorization to Intuition",
+      body: "In our formative years, education began with a formula: \"A for Apple\" — a symbol of rote memorization that flattened the infinite agency of human perception into an unquestioned label. A FOR ART inverts this foundation. We assert that A stands for ART: the primordial language through which ideas acquire physical form, objects acquire meaning, and consciousness interprets reality.",
     },
     {
-      role: "Contemporary Artist",
-      name: "Sutharth S. Prabakaran",
-      credentials: "BFA, College of Fine Arts and Crafts, Chennai",
-      portrait: "/assets/profile_pics/sutharth.jpeg",
-      bio: "Sutharth S. Prabakaran was born and raised in Chennai in an artistic environment that nurtured curiosity and experimental contemporary thought. His multidisciplinary practice moves across sculpture, digital art, video installation, short films, and experimental performance theatre. Notable showcases include the Neelam Art Festival at Lalit Kala Akademi and cultural forums across India.",
-      quote: "Living in 2k generation, life is fast forwarded in 2X. I feel my work of art should try to make it 1.5X or best to 1X for a band of time.",
+      num: "02 // EXPERIENCE",
+      title: "Art Is Not Simply Observed. It Is Experienced.",
+      body: "A FOR ART investigates how ideas acquire form and how artistic expressions transform the spaces and experiences around us. We reject the notion that art belongs solely behind protective stanchions or inside speculative vaults — bridging raw material honesty with architectural dialogue and spatial immersion.",
     },
     {
-      role: "Curator & Research Lead",
-      name: "Surweesh S. Prabakaran",
-      credentials: "Curator & AI Engineer Research",
-      portrait: "/assets/profile_pics/surweeshsp_puc.jpeg",
-      bio: "Surweesh S. Prabakaran operates at the intersection of Art, Science, and Technology. Raised in an art-rooted family, he learned early that expression is never merely an output — it is a reflection of what we absorb and silently carry within. As an AI researcher, he is drawn to how ideas form, investigating reinforcement learning systems, asymptotic behavior, and the boundaries between human meaning and algorithmic optimization.",
-      quote: "Expression does not survive optimization. And when correctness becomes absolute, voice diminishes. What is art before it is named, categorized, or institutionalized?",
+      num: "03 // FREEDOM",
+      title: "Art as a Way of Life, Not a Method",
+      body: "A method follows rules; life does not. Art, like life, exists beyond fixed structures — it is freedom. There is no obligation either to record or to ignore tradition. What is considered modern today may become tradition tomorrow. Let tradition remain tradition, and let art remain unrestricted inquiry.",
+    },
+    {
+      num: "04 // TECHNOLOGY",
+      title: "The Unoptimizable Human Signal",
+      body: "We believe ideas are the new raw material. In an era dominated by algorithmic speed and synthetic outputs, correctness has become trivial and beauty can be sampled — but meaning cannot be simulated. Human expression cannot survive through optimization alone; it requires material contemplation, creative friction, and space to breathe.",
     },
   ];
 
   return (
     <main className="min-h-screen bg-surface text-on-surface pt-20 pb-24 px-6 md:px-12 max-w-7xl mx-auto selection:bg-on-surface selection:text-surface">
-      {/* ── 01. The Institution Hero ── */}
+      {/* ── 01. Philosophy & Institutional Premise ── */}
       <section className="mb-20 md:mb-28 max-w-4xl">
         <div className="flex items-center space-x-2 mb-4 font-mono text-xs uppercase tracking-widest text-on-surface-variant">
           <span className="w-1.5 h-1.5 bg-primary"></span>
-          <span>A FOR ART</span>
+          <span>A FOR ART // PHILOSOPHY &amp; ABOUT</span>
         </div>
         <h1 className="font-headline text-4xl sm:text-6xl md:text-7xl font-normal text-on-surface tracking-tight mb-8 leading-[1.05]">
           A for Apple to <span className="italic">A FOR ART</span>
@@ -44,105 +41,154 @@ export default function AboutPage() {
           We were taught to remember. We chose to imagine.
         </p>
         <p className="font-body text-base text-on-surface-variant leading-relaxed max-w-3xl">
-          Rooted in three decades of fine arts practice and contemporary research, A FOR ART challenges conventional frameworks that stifle imagination. Operating across original paintings, sculptures, spatial installations, murals, and computational research, A FOR ART invites viewers to trace the creative process from assumption to intuition.
+          Rooted in three decades of fine arts practice and contemporary computational inquiry, A FOR ART challenges conventional frameworks that stifle imagination — inviting viewers to trace the creative process from assumption to intuition.
         </p>
       </section>
 
-      {/* Hairline Divider */}
-      <div className="border-t border-outline mb-20 md:mb-28"></div>
-
-      {/* ── 02. Leadership Trio ── */}
+      {/* ── 02. Philosophical Pillars ── */}
       <section className="mb-20 md:mb-28">
-        <div className="mb-12">
+        <div className="mb-10">
           <span className="font-mono text-xs uppercase tracking-widest text-on-surface-variant block mb-2">
-            LEADERSHIP &amp; CURATION
+            ART, ONTOLOGY &amp; TECHNOLOGY
           </span>
           <h2 className="font-headline text-3xl sm:text-5xl font-normal text-on-surface tracking-tight">
-            The Founding Practicing Body
+            The Philosophical Foundation
           </h2>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-          {leadership.map((leader) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {philosophyPillars.map((pillar) => (
             <div
-              key={leader.name}
-              className="p-8 bg-white border border-outline flex flex-col justify-between shadow-sm"
+              key={pillar.num}
+              className="p-8 bg-white border border-outline shadow-sm flex flex-col justify-between"
             >
               <div>
-                <div className="aspect-[4/3] overflow-hidden bg-surface-container border border-outline/50 mb-6">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img
-                    src={leader.portrait}
-                    alt={leader.name}
-                    className="w-full h-full object-cover grayscale contrast-110 hover:grayscale-0 transition-all duration-500"
-                  />
-                </div>
-                <span className="font-mono text-[11px] text-secondary uppercase tracking-wider block mb-1">
-                  {leader.role}
+                <span className="font-mono text-[11px] text-secondary uppercase tracking-wider block mb-3 font-medium">
+                  {pillar.num}
                 </span>
-                <h3 className="font-headline text-2xl text-on-surface font-medium mb-1">
-                  {leader.name}
+                <h3 className="font-headline text-2xl text-on-surface font-normal mb-4">
+                  {pillar.title}
                 </h3>
-                <p className="font-mono text-[11px] text-on-surface-variant mb-4">
-                  {leader.credentials}
+                <p className="font-body text-sm text-on-surface-variant leading-relaxed">
+                  {pillar.body}
                 </p>
-                <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed mb-6">
-                  {leader.bio}
-                </p>
-                {leader.name === "Prabhakaran Swaminathan" && (
-                  <Link
-                    href="/artists/prabakaran-swaminathan"
-                    className="inline-flex items-center space-x-1.5 font-mono text-xs text-secondary hover:text-on-surface mb-6 transition-colors"
-                  >
-                    <span>View Documented Works (20)</span>
-                    <ArrowRight size={12} />
-                  </Link>
-                )}
-                {leader.name === "Sutharth S. Prabakaran" && (
-                  <Link
-                    href="/artists/sutharth-prabakaran"
-                    className="inline-flex items-center space-x-1.5 font-mono text-xs text-secondary hover:text-on-surface mb-6 transition-colors"
-                  >
-                    <span>View Documented Works (15)</span>
-                    <ArrowRight size={12} />
-                  </Link>
-                )}
-                {(leader.name.includes("Surweesh") || leader.name.includes("Suweesh")) && (
-                  <Link
-                    href="/artists/surweesh-prabakaran"
-                    className="inline-flex items-center space-x-1.5 font-mono text-xs text-secondary hover:text-on-surface mb-6 transition-colors"
-                  >
-                    <span>Curatorial Profile &amp; Research</span>
-                    <ArrowRight size={12} />
-                  </Link>
-                )}
               </div>
-
-              <blockquote className="p-4 border-t border-outline font-headline text-sm text-on-surface italic leading-relaxed">
-                &ldquo;{leader.quote}&rdquo;
-              </blockquote>
             </div>
           ))}
         </div>
       </section>
 
       {/* Hairline Divider */}
+      <div className="border-t border-outline mb-20 md:mb-28"></div>
+
+      {/* ── 03. Curatorial Direction (Curator Only) ── */}
+      <section className="mb-20 md:mb-28 space-y-12">
+        <div>
+          <span className="font-mono text-xs uppercase tracking-widest text-on-surface-variant block mb-2">
+            CURATORIAL DIRECTION &amp; RESEARCH
+          </span>
+          <h2 className="font-headline text-3xl sm:text-5xl font-normal text-on-surface tracking-tight">
+            The Curator
+          </h2>
+        </div>
+
+        {/* Curator Monograph Card */}
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-12 items-start p-8 md:p-12 bg-white border border-outline shadow-sm">
+          <div className="md:col-span-4 aspect-[4/5] overflow-hidden bg-surface-container border border-outline/50">
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={SURWEESH_ARTIST_PROFILE.portrait_url || "/assets/profile_pics/surweeshsp_puc.jpeg"}
+              alt={SURWEESH_ARTIST_PROFILE.name}
+              className="w-full h-full object-cover grayscale contrast-110 hover:grayscale-0 transition-all duration-500"
+            />
+          </div>
+
+          <div className="md:col-span-8 flex flex-col justify-between space-y-6">
+            <div>
+              <span className="font-mono text-xs text-secondary uppercase tracking-widest block mb-2 font-medium">
+                CURATOR &amp; RESEARCH LEAD
+              </span>
+              <h3 className="font-headline text-3xl sm:text-4xl text-on-surface font-normal mb-2">
+                {SURWEESH_ARTIST_PROFILE.name}
+              </h3>
+              <p className="font-mono text-xs text-on-surface-variant mb-5">
+                {SURWEESH_ARTIST_PROFILE.credentials}
+              </p>
+              <p className="font-body text-sm sm:text-base text-on-surface-variant leading-relaxed mb-6">
+                {SURWEESH_ARTIST_PROFILE.bio}
+              </p>
+              {SURWEESH_ARTIST_PROFILE.statement && (
+                <blockquote className="p-4 bg-surface border border-outline border-l-2 border-l-secondary font-headline text-base text-on-surface italic leading-relaxed mb-4">
+                  &ldquo;{SURWEESH_ARTIST_PROFILE.statement}&rdquo;
+                </blockquote>
+              )}
+              {SURWEESH_ARTIST_PROFILE.manifesto && (
+                <p className="font-body text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                  {SURWEESH_ARTIST_PROFILE.manifesto}
+                </p>
+              )}
+            </div>
+
+            <div className="pt-6 border-t border-outline flex flex-wrap items-center justify-between gap-4 font-mono text-xs">
+              <Link
+                href="/artists/surweesh-prabakaran"
+                className="inline-flex items-center space-x-1.5 text-secondary hover:text-on-surface transition-colors uppercase tracking-wider"
+              >
+                <span>Full Curatorial Profile</span>
+                <ArrowRight size={13} />
+              </Link>
+              <a
+                href={`mailto:${SURWEESH_ARTIST_PROFILE.contact_email || "surweeshsp@gmail.com"}`}
+                className="inline-flex items-center gap-1.5 text-on-surface hover:text-secondary transition-colors"
+              >
+                <Mail size={13} className="text-secondary" />
+                <span>{SURWEESH_ARTIST_PROFILE.contact_email || "surweeshsp@gmail.com"}</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        {SURWEESH_ARTIST_PROFILE.exhibitions && SURWEESH_ARTIST_PROFILE.exhibitions.length > 0 && (
+          <div className="p-8 border border-outline bg-white shadow-sm">
+            <span className="font-mono text-xs uppercase tracking-widest text-on-surface-variant block mb-4">
+              CURATORIAL // CHRONOLOGY &amp; ROLES
+            </span>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              {SURWEESH_ARTIST_PROFILE.exhibitions.map((ex, i) => (
+                <div key={i} className="p-4 bg-surface border border-outline">
+                  <span className="font-headline text-xl text-secondary block font-normal">
+                    {ex.year}
+                  </span>
+                  <strong className="font-body text-sm text-on-surface block mt-1">
+                    {ex.title}
+                  </strong>
+                  <span className="font-mono text-xs text-on-surface-variant block mt-1">
+                    {ex.venue}
+                  </span>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+      </section>
+
+      {/* Hairline Divider */}
       <div className="border-t border-outline mb-16 md:mb-24"></div>
 
-      {/* ── 03. Direct Collaboration CTA ── */}
+      {/* ── 04. Direct Collaboration CTA ── */}
       <section className="text-center py-12 max-w-2xl mx-auto">
         <h3 className="font-headline text-3xl sm:text-4xl font-normal text-on-surface mb-4">
           Engage with A FOR ART
         </h3>
         <p className="font-body text-sm text-on-surface-variant leading-relaxed mb-8">
-          Inquire about curatorial acquisitions, private viewings, or custom architectural spatial commissions.
+          Explore the practicing artists in our Gallery, or reach out for curatorial inquiries and architectural commissions.
         </p>
         <div className="flex flex-col sm:flex-row justify-center items-center gap-4">
           <Link
-            href="/commissions/new"
+            href="/gallery"
             className="w-full sm:w-auto px-8 py-3.5 bg-primary text-surface font-body text-sm font-medium hover:bg-secondary transition-colors inline-flex items-center justify-center space-x-2"
           >
-            <span>Commission a Work</span>
+            <span>Explore the Gallery</span>
             <ArrowRight size={14} />
           </Link>
           <Link

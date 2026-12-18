@@ -33,11 +33,11 @@ const DEFAULT_COLLECTIONS: Collection[] = [
   },
   {
     id: "sutharth-spatial",
-    title: "Sutharth S. Prabakaran — 2X to 1X Spatial Works",
+    title: "Sutharth S Prabakaran — 2X to 1X Spatial Works",
     slug: "sutharth-spatial",
     tagline: "Sculpture, spatial installations, and temporal decelerations.",
     curatorial_essay:
-      "Works by Sutharth S. Prabakaran examining temporal retardation, material weight, and contemporary spatial memory.",
+      "Works by Sutharth S Prabakaran examining temporal retardation, material weight, and contemporary spatial memory.",
     cover_image_url: SUTHARTH_ARTWORKS[0]?.primary_image_url || "/works/sutharth/su-24.jpg",
     is_published: true,
     sort_order: 2,

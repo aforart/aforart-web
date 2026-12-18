@@ -9,9 +9,9 @@ export default function PublishPage() {
       title: "A FOR ART — Official Exhibition Press Kit",
       category: "Press & Curatorial Kit",
       format: "PDF Document · 24 Pages",
-      desc: "Complete curatorial statements, artist biographies for Prabakaran Swaminathan, Sutharth S. Prabakaran, and Surweesh S. Prabakaran, Gallery Veda venue notes, and high-res image plates.",
+      desc: "Complete curatorial statements, artist biographies for Prabakaran Swaminathan, Sutharth S Prabakaran, and Surweesh S Prabakaran, Gallery Veda venue notes, and high-res image plates.",
     },
-    
+
     {
       title: "It Speaks When Forgets Itself — Curatorial Essay",
       category: "Theoretical Paper",

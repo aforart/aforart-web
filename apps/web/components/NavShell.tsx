@@ -14,13 +14,13 @@ export default function NavShell() {
 
   const standardNavLinks = [
     { label: "Home", href: "/home" },
-    { label: "Collection", href: "/artworks" },
+    { label: "Gallery", href: "/gallery" },
     { label: "Custom Murals & Commissions", href: "/commissions/new" },
     { label: "Philosophy & About", href: "/about" },
   ];
 
   const gatewayNavLinks = [
-    { label: "COLLECTION", href: "/artworks" },
+    { label: "GALLERY", href: "/gallery" },
     { label: "COMMISSIONS", href: "/commissions/new" },
     { label: "PHILOSOPHY & ABOUT", href: "/about" },
   ];
@@ -52,29 +52,13 @@ export default function NavShell() {
 
 
 
-        {/* Right (Gateway) or Centre/Right (Main Website): Navigation Links */}
-        <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
-          {isGateway ? (
-            <div className="flex items-center space-x-4 lg:space-x-6 text-[11px] font-mono uppercase tracking-widest text-on-surface-variant">
-              {gatewayNavLinks.map((link, idx) => (
-                <div key={link.href} className="flex items-center space-x-4 lg:space-x-6">
-                  <Link
-                    href={link.href}
-                    className="hover:text-on-surface transition-colors"
-                  >
-                    {link.label}
-                  </Link>
-                  {idx < gatewayNavLinks.length - 1 && (
-                    <span className="text-outline font-light select-none">|</span>
-                  )}
-                </div>
-              ))}
-            </div>
-          ) : (
-            standardNavLinks.map((link) => {
+        {/* Centre/Right (Main Website only): Navigation Links */}
+        {!isGateway && (
+          <nav className="hidden md:flex items-center space-x-6 lg:space-x-8">
+            {standardNavLinks.map((link) => {
               const active =
                 pathname === link.href ||
-                (link.href === "/artworks" && pathname.startsWith("/artworks")) ||
+                (link.href === "/gallery" && (pathname.startsWith("/gallery") || pathname.startsWith("/artworks"))) ||
                 (link.href === "/home" && (pathname === "/home" || pathname === "/editorial"));
               return (
                 <Link
@@ -88,9 +72,9 @@ export default function NavShell() {
                   {link.label}
                 </Link>
               );
-            })
-          )}
-        </nav>
+            })}
+          </nav>
+        )}
 
         {/* Trailing Actions (Non-gateway only) */}
         {!isGateway && (
@@ -125,21 +109,23 @@ export default function NavShell() {
           </div>
         )}
 
-        {/* Mobile menu button */}
-        <button
-          onClick={() => setIsOpen(!isOpen)}
-          className="md:hidden text-on-surface p-1"
-          aria-label="Toggle navigation"
-        >
-          {isOpen ? <X size={20} /> : <Menu size={20} />}
-        </button>
+        {/* Mobile menu button (Non-gateway only) */}
+        {!isGateway && (
+          <button
+            onClick={() => setIsOpen(!isOpen)}
+            className="md:hidden text-on-surface p-1"
+            aria-label="Toggle navigation"
+          >
+            {isOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
+        )}
       </div>
 
       {/* Mobile drawer */}
-      {isOpen && (
+      {isOpen && !isGateway && (
         <div className="md:hidden bg-surface border-b border-outline px-6 py-6 space-y-4">
           <div className="flex flex-col space-y-3 font-mono text-xs uppercase tracking-wider">
-            {(isGateway ? gatewayNavLinks : standardNavLinks).map((link) => (
+            {standardNavLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}

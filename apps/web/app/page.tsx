@@ -19,9 +19,8 @@ export default function EntryGatewayPage() {
 
   return (
     <div
-      className={`min-h-screen bg-surface transition-opacity duration-500 ease-out ${
-        isTransitioning ? "opacity-0" : "opacity-100"
-      }`}
+      className={`min-h-screen bg-surface transition-opacity duration-500 ease-out ${isTransitioning ? "opacity-0" : "opacity-100"
+        }`}
     >
       {/* ─────────────────────────────────────────────────────────────
           1. FIRST VIEWPORT — THE ESSENTIAL INSTITUTIONAL INTRODUCTION
@@ -47,18 +46,20 @@ export default function EntryGatewayPage() {
           </div>
 
           {/* Institutional Epigraph */}
-          <div className="space-y-4 mb-10 max-w-xl mx-auto">
+          <div className="space-y-3 mb-10 max-w-xl mx-auto">
             <h1 className="font-headline text-3xl sm:text-4xl md:text-5xl italic text-on-surface tracking-tight font-normal">
-              &ldquo;Curiosity Matters&rdquo;
+              A for ART Studio
             </h1>
-            <p className="font-body text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed font-normal">
+            <p className="font-mono text-xs uppercase tracking-widest text-secondary">
+              Founder — Prabakaran Swaminathan
+            </p>
+            <p className="font-body text-sm text-on-surface-variant max-w-md mx-auto leading-relaxed font-normal pt-1">
               An art sanctuary dedicated to spatial architecture, contemporary curation, and timeless artistic interventions.
             </p>
           </div>
 
-          {/* Primary Action Buttons */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-6 w-full max-w-md mb-12 sm:mb-14">
-            {/* Primary Action: Enters the Institutional Website */}
+          {/* Primary Action Button */}
+          <div className="flex items-center justify-center w-full max-w-md mb-12 sm:mb-14">
             <button
               onClick={handleEnter}
               className="w-full sm:w-auto px-8 py-3.5 bg-primary text-surface font-body text-sm font-medium tracking-wide border border-transparent hover:bg-secondary transition-colors duration-200 text-center flex items-center justify-center space-x-2.5 rounded-none cursor-pointer"
@@ -66,15 +67,6 @@ export default function EntryGatewayPage() {
               <span>ENTER A FOR ART</span>
               <ArrowRight size={15} />
             </button>
-
-            {/* Secondary Action: Explore Collection */}
-            <Link
-              href="/artworks"
-              className="w-full sm:w-auto px-6 py-3.5 bg-transparent text-on-surface font-body text-sm font-medium border border-outline hover:border-on-surface hover:bg-surface-container-low transition-all duration-200 text-center flex items-center justify-center space-x-2 rounded-none"
-            >
-              <span>EXPLORE THE COLLECTION</span>
-              <ExternalLink size={15} />
-            </Link>
           </div>
         </div>
 
@@ -171,17 +163,6 @@ export default function EntryGatewayPage() {
                 <span>→</span>
               </Link>
             </div>
-          </div>
-
-          {/* Invitation to Enter the Institution */}
-          <div className="mt-16 text-center">
-            <button
-              onClick={handleEnter}
-              className="px-8 py-3.5 bg-primary text-surface font-body text-sm font-medium tracking-wide hover:bg-secondary transition-colors inline-flex items-center space-x-2"
-            >
-              <span>ENTER TO SPACE</span>
-              <ArrowRight size={15} />
-            </button>
           </div>
         </div>
       </section>

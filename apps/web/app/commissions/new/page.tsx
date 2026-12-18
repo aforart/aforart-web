@@ -96,7 +96,7 @@ export default function NewCommissionPage() {
           Commission a <span className="italic">Mural or Artwork</span>
         </h1>
         <p className="font-body text-base text-on-surface-variant leading-relaxed max-w-2xl font-normal">
-          Collaborate directly with Prabakaran Swaminathan and Sutharth S. Prabakaran on site-specific architectural murals, tailored canvases, and large-scale spatial installations.
+          Collaborate directly with Prabakaran Swaminathan and Sutharth S Prabakaran on site-specific architectural murals, tailored canvases, and large-scale spatial installations.
         </p>
       </div>
 

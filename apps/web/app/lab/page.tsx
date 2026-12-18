@@ -5,7 +5,7 @@ export default function LabPage() {
   const experiments = [
     {
       title: "Asymptotic Behavior in Generative Systems",
-      lead: "Surweesh S. Prabakaran",
+      lead: "Surweesh S Prabakaran",
       status: "Published Paper & Physical Installation",
       desc: "Investigating systems that endlessly approach coherence or emotional resolution without ever fully attaining it. How human correction shapes machine obedience into expressive error.",
     },
@@ -17,7 +17,7 @@ export default function LabPage() {
     },
     {
       title: "Neural Vision & Surface Pyrolysis",
-      lead: "Prabakaran Swaminathan & Surweesh S. Prabakaran",
+      lead: "Prabakaran Swaminathan & Surweesh S Prabakaran",
       status: "Material Experiment",
       desc: "Contrasting traditional wood carbonization (pyrolysis) with synthetic neural texture generation, exploring why biological charred carbon carries affective resonance that synthetic pixels lack.",
     },

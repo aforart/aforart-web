@@ -203,7 +203,7 @@ export default function AdminDashboardPage() {
                 Real-time stock synchronization between physical gallery sales and online inquiries.
               </p>
               <p>
-                Current Opening: <span className="text-cyan-bright">A for ART</span> (Prabakaran Swaminathan & Sutharth S. Prabakaran; Curated by Surweesh S. Prabakaran).
+                Current Opening: <span className="text-cyan-bright">A for ART</span> (Prabakaran Swaminathan & Sutharth S Prabakaran; Curated by Surweesh S Prabakaran).
               </p>
             </div>
           </div>
